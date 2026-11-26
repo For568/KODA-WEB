@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koda Web · Criamos sites com precisão</title>
+<meta name="description" content="Koda Web: sites institucionais, landing pages, lojas virtuais e SEO. Veja o portfólio e chame no WhatsApp.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Russo+One&family=Yuji+Syuku&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{if(sessionStorage.getItem('koda-cut'))document.documentElement.classList.add('cut-in')}catch(e){}</script>
+</head>
+<body class="pg-home">
+
+<div id="loader" aria-hidden="true">
+  <div class="lh lh-a"><div class="lhi"><div class="lc"><span class="k kanji" lang="ja">侍</span></div><span class="lbl russo">KODA WEB</span></div></div>
+  <div class="lh lh-b"><div class="lhi"><div class="lc"><span class="k kanji" lang="ja">侍</span></div><span class="lbl russo">KODA WEB</span></div></div>
+  <span class="cutline"></span>
+</div>
+<div id="wipe" aria-hidden="true"></div>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Koda Web, início">
+      <img src="img/logo-capacete.png" alt="">
+      <span>KODA WEB</span>
+    </a>
+    <button class="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+    <nav class="links">
+      <a href="#servicos">Serviços</a>
+      <a href="#porque">Por que nós</a>
+      <a href="#processo">Processo</a>
+      <a href="portfolio.html" data-go>Portfólio</a>
+      <a class="btn btn-red" data-wa href="#">Fale conosco</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="topo">
+  <svg class="seigaiha" aria-hidden="true" width="100%" height="100%"></svg>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="tag fade d1">Agência de sites</span>
+      <h1>
+        <span class="line"><span>Criamos sites com</span></span>
+        <span class="line"><span><em>precisão</em> de</span></span>
+        <span class="line"><span>samurai</span></span>
+      </h1>
+      <p class="lead fade d2">Sites rápidos, bonitos e feitos para vender. Do primeiro rascunho ao site no ar, cada detalhe pensado para a sua marca se destacar.</p>
+      <div class="ctas fade d3">
+        <a class="btn btn-red" href="portfolio.html" data-go>
+          Ver portfólio
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-out" data-wa href="#">Chamar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="art">
+      <div class="sun" data-par="0.3" aria-hidden="true"></div>
+      <div class="ring" aria-hidden="true"></div>
+      <img class="samurai" data-par="-0.5" src="img/samurai-sombra.png" alt="Silhueta de samurai diante de um sol vermelho, cercado por telas de computador e celular mostrando sites">
+      <div class="vkanji kanji" lang="ja" aria-hidden="true"><span>侍</span><span>武者</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">ROLE<i></i></div>
+  <svg class="brush" aria-hidden="true" viewBox="0 0 1440 200" preserveAspectRatio="none">
+    <defs>
+      <filter id="bristle" x="-5%" y="-40%" width="110%" height="180%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.002 0.3" numOctaves="3" seed="11" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="rough" x="-5%" y="-40%" width="110%" height="180%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="22"/>
+      </filter>
+    </defs>
+    <!-- papel por baixo -->
+    <rect x="0" y="150" width="1440" height="50" fill="#FAFAFA"/>
+    <!-- pincelada grossa principal -->
+    <g filter="url(#bristle)" fill="#FAFAFA">
+      <path d="M-40 150 C 140 120, 300 96, 520 84 C 760 70, 980 46, 1180 38 C 1300 34, 1400 40, 1480 52 L 1480 200 L -40 200 Z"/>
+      <path d="M-30 128 C 200 92, 460 70, 720 58 C 960 46, 1160 22, 1470 26 L 1470 60 C 1160 52, 960 76, 720 88 C 460 100, 200 120, -30 150 Z" opacity=".92"/>
+      <path d="M200 96 C 420 66, 700 46, 980 34 C 1100 28, 1200 20, 1320 18 L 1320 30 C 1200 32, 1100 40, 980 46 C 700 58, 420 78, 200 104 Z" opacity=".8"/>
+    </g>
+    <!-- fios do pincel seco, acima da pincelada -->
+    <g filter="url(#rough)" fill="#FAFAFA">
+      <path d="M40 104 C 300 78, 520 84, 700 76 L 700 80 C 520 88, 300 84, 40 108 Z" opacity=".9"/>
+      <path d="M380 92 C 600 72, 900 70, 1100 60 L 1100 64 C 900 74, 600 78, 380 96 Z" opacity=".75"/>
+      <path d="M820 78 C 1000 60, 1200 50, 1420 62 L 1420 66 C 1200 56, 1000 66, 820 82 Z" opacity=".85"/>
+      <path d="M160 98 C 260 90, 340 88, 430 86 L 430 89 C 340 92, 260 94, 160 101 Z" opacity=".6"/>
+      <path d="M1040 66 C 1140 58, 1240 54, 1330 56 L 1330 58.5 C 1240 57, 1140 61, 1040 69 Z" opacity=".6"/>
+      <path d="M560 84 C 680 76, 760 74, 880 72 L 880 74 C 760 77, 680 79, 560 86.5 Z" opacity=".5"/>
+    </g>
+    <!-- respingos de tinta -->
+    <g fill="#FAFAFA">
+      <ellipse cx="212" cy="74" rx="5" ry="3"/><circle cx="236" cy="82" r="2"/><circle cx="488" cy="62" r="3"/><circle cx="502" cy="70" r="1.6"/>
+      <ellipse cx="760" cy="52" rx="4" ry="2.6"/><circle cx="782" cy="60" r="1.8"/><circle cx="1012" cy="40" r="3.4"/><circle cx="1034" cy="47" r="1.6"/>
+      <circle cx="1262" cy="34" r="2.6"/><ellipse cx="1378" cy="44" rx="4" ry="2.4"/><circle cx="96" cy="88" r="2.2"/><circle cx="640" cy="66" r="1.4"/>
+    </g>
+  </svg>
+</section>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="light sec" id="servicos">
+  <span class="bigk kanji" lang="ja" aria-hidden="true" style="right:-40px;top:40px">忍者</span>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv l">
+        <span class="tag">O que fazemos</span>
+        <h2>Armas certas para sua marca vencer online</h2>
+      </div>
+      <p class="rv r">Cada projeto é desenhado do zero, pensado para o seu cliente e pronto para aparecer no Google e no celular.</p>
+    </div>
+    <div class="cards">
+      <article class="scard rv" data-tilt>
+        <span class="glow"></span><span class="c1"></span><span class="c2"></span><span class="num">01</span>
+        <div class="ico"><svg viewBox="0 0 64 70" width="64" height="70" aria-hidden="true">
+          <g fill="#E9081A">
+            <path d="M30 22 L10 2 Q7 0 8 4 L24 25 Z"/>
+            <path d="M34 22 L54 2 Q57 0 56 4 L40 25 Z"/>
+            <path d="M12 30 Q12 14 32 13 Q52 14 52 30 Z"/>
+            <path d="M8 31 L56 31 L58 35 L6 35 Z"/>
+            <path d="M6 35 L2 46 L10 44 L13 37 Z"/>
+            <path d="M58 35 L62 46 L54 44 L51 37 Z"/>
+            <path d="M14 37 L50 37 Q48 52 32 52 Q16 52 14 37 Z M20 41 L28 43 L27 45 L19 43 Z M44 41 L36 43 L37 45 L45 43 Z"/>
+            <path d="M22 54 L42 54 L39 64 Q32 69 25 64 Z M26 57 L38 57 L37 59 L27 59 Z M27 61 L37 61 L35.5 63 L28.5 63 Z" fill-rule="evenodd"/>
+            <path d="M5 48 L13 46 L18 58 L9 60 Z M59 48 L51 46 L46 58 L55 60 Z" opacity=".85"/>
+          </g>
+          <circle cx="32" cy="22" r="4" fill="#0B0B0B"/>
+          <circle cx="32" cy="22" r="2" fill="#E9081A"/>
+          <path d="M15 28 Q32 24 49 28" fill="none" stroke="#0B0B0B" stroke-width="1.2"/>
+        </svg></div>
+        <div><h3 data-scramble>Sites institucionais</h3><p>Desenvolvimento rápido e focado em destacar sua marca online.</p></div>
+      </article>
+      <article class="scard rv" data-tilt data-delay="120">
+        <span class="glow"></span><span class="c1"></span><span class="c2"></span><span class="num">02</span>
+        <div class="ico"><svg viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><g transform="rotate(-45 32 32)" fill="#E9081A"><rect x="1" y="29.5" width="15" height="5" rx="1"/><path d="M3 29.5 L6 34.5 M7 29.5 L10 34.5 M11 29.5 L14 34.5" stroke="#000" stroke-width="1"/><rect x="16" y="26" width="2.5" height="12" rx="1"/><path d="M19 30 L55 29.2 Q61 29.6 63 32 Q60 33.6 55 33.8 L19 34 Z"/></g></svg></div>
+        <div><h3 data-scramble>Landing pages</h3><p>Uma página certeira, feita para transformar visitante em cliente.</p></div>
+      </article>
+      <article class="scard rv" data-tilt>
+        <span class="glow"></span><span class="c1"></span><span class="c2"></span><span class="num">03</span>
+        <div class="ico"><svg viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><g fill="#E9081A"><path d="M2 9 Q32 17 62 9 L60 16 Q32 22 4 16 Z"/><rect x="9" y="20" width="46" height="4"/><rect x="29" y="24" width="6" height="7"/><rect x="5" y="30" width="54" height="5"/><rect x="14" y="19" width="6" height="42"/><rect x="44" y="19" width="6" height="42"/></g></svg></div>
+        <div><h3 data-scramble>Lojas virtuais</h3><p>E-commerce completo para vender seus produtos todos os dias, a qualquer hora.</p></div>
+      </article>
+      <article class="scard rv spin-hover" data-tilt data-delay="120">
+        <span class="glow"></span><span class="c1"></span><span class="c2"></span><span class="num">04</span>
+        <div class="ico"><svg viewBox="0 0 64 64" width="62" height="62" aria-hidden="true"><path fill="#E9081A" fill-rule="evenodd" d="M6 6 L32 21 L58 6 L43 32 L58 58 L32 43 L6 58 L21 32 Z M37 32 A5 5 0 1 0 27 32 A5 5 0 1 0 37 32 Z"/></svg></div>
+        <div><h3 data-scramble>Otimização SEO</h3><p>Seu site aparecendo no Google para quem procura o que você vende.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Sites institucionais</span><b>侍</b><span>Landing pages</span><b>忍</b><span>Lojas virtuais</span><b>武</b><span>SEO</span><b>侍</b><span>Design responsivo</span><b>忍</b>
+    <span>Sites institucionais</span><b>侍</b><span>Landing pages</span><b>忍</b><span>Lojas virtuais</span><b>武</b><span>SEO</span><b>侍</b><span>Design responsivo</span><b>忍</b>
+  </div>
+</div>
+
+<!-- ================= POR QUE ================= -->
+<section class="light sec" id="porque">
+  <div class="wrap why">
+    <div class="torii rv s">
+      <img data-par="-0.15" src="img/torii-portal.png" width="960" height="943" alt="Portal torii vermelho diante de um círculo vermelho pincelado">
+    </div>
+    <div>
+      <span class="tag rv">Por que a Koda Web?</span>
+      <h2 class="rv">Disciplina de samurai em cada linha de código</h2>
+      <p class="rv">Nada de modelo pronto. Seu site nasce sob medida, com foco em resultado e no jeito que o seu cliente navega.</p>
+      <ul class="checks">
+        <li class="rv" data-delay="0"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#E9081A"/><path d="M6.5 12.5 L10.2 16 L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Design exclusivo, feito para a sua marca</li>
+        <li class="rv" data-delay="120"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#E9081A"/><path d="M6.5 12.5 L10.2 16 L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Perfeito no celular, no tablet e no computador</li>
+        <li class="rv" data-delay="240"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#E9081A"/><path d="M6.5 12.5 L10.2 16 L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Carregamento rápido e pronto para o Google</li>
+        <li class="rv" data-delay="360"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#E9081A"/><path d="M6.5 12.5 L10.2 16 L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Botão de WhatsApp para o cliente falar com você na hora</li>
+        <li class="rv" data-delay="480"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#E9081A"/><path d="M6.5 12.5 L10.2 16 L17.5 8.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Atendimento direto, sem intermediário</li>
+      </ul>
+      <a class="btn btn-red rv" data-wa href="#">Quero meu site</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESSO ================= -->
+<section class="sec dark" id="processo" style="background:var(--fundo);overflow:hidden">
+  <span class="bigk kanji" lang="ja" aria-hidden="true" style="left:-30px;bottom:-60px">武者</span>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv l">
+        <span class="tag">Como funciona</span>
+        <h2>Do primeiro golpe<br>ao site no ar</h2>
+      </div>
+      <p class="rv r">Um caminho simples e transparente. Você acompanha cada etapa e aprova tudo antes de publicar.</p>
+    </div>
+    <div class="steps">
+      <span class="bar" aria-hidden="true"></span>
+      <div class="step"><div class="dot kanji" lang="ja" aria-hidden="true">一</div><h3>Conversa</h3><p>Entendemos seu negócio, seu público e o que o site precisa entregar.</p></div>
+      <div class="step"><div class="dot kanji" lang="ja" aria-hidden="true">二</div><h3>Estratégia</h3><p>Definimos as páginas, os textos e o caminho que leva o visitante a comprar.</p></div>
+      <div class="step"><div class="dot kanji" lang="ja" aria-hidden="true">三</div><h3>Design</h3><p>Criamos o visual sob medida e ajustamos até você aprovar.</p></div>
+      <div class="step"><div class="dot kanji" lang="ja" aria-hidden="true">四</div><h3>Lançamento</h3><p>Site no ar, rápido, seguro e pronto para receber clientes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA PORTFÓLIO ================= -->
+<section class="band">
+  <svg class="seigaiha" aria-hidden="true" width="100%" height="100%" style="position:absolute;inset:0;opacity:.5"></svg>
+  <div class="wrap" style="position:relative">
+    <div>
+      <span class="tag rv">Portfólio</span>
+      <h2 class="rv">Veja o que <span class="outline">já</span><br>criamos</h2>
+      <p class="rv">Conheça projetos de diferentes segmentos e imagine o próximo: o seu.</p>
+      <a class="btn btn-red rv" href="portfolio.html" data-go>
+        Ver portfólio completo
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <a class="stack rv s" href="portfolio.html" data-go aria-label="Abrir o portfólio">
+      <div class="mini"><div class="mock th-a"><div class="bar"><i></i><i></i><i></i></div><div class="pg"><div class="t"></div><div class="t2"></div><div class="b"></div><div class="blk"></div></div></div></div>
+      <div class="mini"><div class="mock th-c"><div class="bar"><i></i><i></i><i></i></div><div class="pg"><div class="t"></div><div class="t2"></div><div class="b"></div><div class="blk"></div></div></div></div>
+      <div class="mini"><div class="mock th-b"><div class="bar"><i></i><i></i><i></i></div><div class="pg"><div class="t"></div><div class="t2"></div><div class="b"></div><div class="blk"></div></div></div></div>
+    </a>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final">
+  <div class="sun2" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="tag rv" style="justify-content:center">Vamos conversar</span>
+    <h2 class="rv">Seu site pronto<br>para a batalha</h2>
+    <p class="rv">Me chama no WhatsApp, conta sobre o seu negócio e eu te mostro como o seu site pode ficar.</p>
+    <a class="btn btn-red rv s" data-wa href="#" style="min-height:60px;padding:0 34px;font-size:17px">
+      <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true" style="width:24px;height:24px"><path d="M16 3C8.8 3 3 8.6 3 15.6c0 2.4.7 4.7 1.9 6.6L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.6 13-12.6S23.2 3 16 3zm0 23.4c-1.9 0-3.7-.5-5.2-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1-1.6-1.6-3.5-1.6-5.4C5.5 10 10.2 5.5 16 5.5S26.5 10 26.5 15.6 21.8 26.4 16 26.4z"/><path d="M11.5 9.8c.3-.6.6-.6.9-.6h.8c.3 0 .6.1.8.6l1.1 2.6c.1.3.1.6-.1.9l-.8 1c-.2.3-.2.5 0 .8.9 1.5 2.2 2.8 3.8 3.6.3.2.6.1.8-.1l1-1.2c.2-.3.5-.3.8-.2l2.5 1.2c.3.2.5.4.5.7 0 .8-.3 1.9-1 2.4-.9.6-2.1.9-3.5.4-2.9-1-5.5-3.3-7-6-1-1.8-1.1-3.6-.6-4.7z"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#topo"><img src="img/logo-capacete.png" alt="" style="width:30px;height:32px"><span style="font-size:18px">KODA WEB</span></a>
+    <span>© 2026 Koda Web · Criamos sites com precisão</span>
+  </div>
+</footer>
+
+<a class="wa" data-wa href="#" aria-label="Conversar no WhatsApp">
+  <span class="tip">Fale comigo no WhatsApp</span>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.8 3 3 8.6 3 15.6c0 2.4.7 4.7 1.9 6.6L3 29l7-1.8c1.8 1 3.9 1.5 6 1.5 7.2 0 13-5.6 13-12.6S23.2 3 16 3zm0 23.4c-1.9 0-3.7-.5-5.2-1.4l-.4-.2-4.1 1.1 1.1-4-.3-.4c-1-1.6-1.6-3.5-1.6-5.4C5.5 10 10.2 5.5 16 5.5S26.5 10 26.5 15.6 21.8 26.4 16 26.4z"/><path d="M11.5 9.8c.3-.6.6-.6.9-.6h.8c.3 0 .6.1.8.6l1.1 2.6c.1.3.1.6-.1.9l-.8 1c-.2.3-.2.5 0 .8.9 1.5 2.2 2.8 3.8 3.6.3.2.6.1.8-.1l1-1.2c.2-.3.5-.3.8-.2l2.5 1.2c.3.2.5.4.5.7 0 .8-.3 1.9-1 2.4-.9.6-2.1.9-3.5.4-2.9-1-5.5-3.3-7-6-1-1.8-1.1-3.6-.6-4.7z"/></svg>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
